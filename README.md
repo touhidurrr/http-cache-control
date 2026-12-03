@@ -6,7 +6,7 @@ header value from a JavaScript directives object.
 
 ## Features
 
-- 🪶 Tiny, 1.24KB js footprint.
+- 🪶 Tiny, minimal footprint.
 - ⏱️ Write durations naturally, like `"1h30m" → 5400` seconds, thanks to
   [`parse-duration`](https://www.npmjs.com/package/parse-duration).
 - 🧾 Array support for `noCache` and `private`:
