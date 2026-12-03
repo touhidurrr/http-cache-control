@@ -1,6 +1,6 @@
 {
   "name": "http-cache-control",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build HTTP Cache-Control header values from directives.",
   "keywords": [
     "cache",
