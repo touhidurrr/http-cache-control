@@ -1,0 +1,8 @@
+[install]
+minimumReleaseAge = '3 days'
+
+[fmt]
+jsdoc = true
+proseWrap = "always"
+sortPackageJson = true
+experimentalTernaries = true

@@ -1,0 +1,4 @@
+*.tgz
+test*
+!tests/
+node_modules/

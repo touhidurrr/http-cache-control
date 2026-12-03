@@ -1,0 +1,50 @@
+{
+  "name": "http-cache-control",
+  "version": "1.0.0",
+  "description": "Build HTTP Cache-Control header values from directives.",
+  "keywords": [
+    "cache",
+    "cache-control",
+    "cache-directives",
+    "caching",
+    "headers",
+    "http",
+    "http-caching",
+    "http-headers"
+  ],
+  "homepage": "https://github.com/touhidur/http-cache-control",
+  "bugs": "https://github.com/touhidur/http-cache-control/issues",
+  "license": "BSD-3-Clause",
+  "author": {
+    "name": "Md. Touhidur Rahman",
+    "email": "http-cache-control@touhidur.bd",
+    "url": "https://touhidur.bd"
+  },
+  "repository": "https://github.com/touhidur/http-cache-control",
+  "funding": [
+    {
+      "type": "buymeacoffee",
+      "url": "https://www.buymeacoffee.com/touhidurrr"
+    },
+    {
+      "type": "patreon",
+      "url": "https://www.patreon.com/touhidurRR"
+    }
+  ],
+  "files": [
+    "index.js",
+    "types.d.ts"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./types.d.ts",
+  "scripts": {
+    "format": "bun fmt",
+    "lint": "bun fmt --check && bun check",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "parse-duration": "^2.1.11"
+  }
+}
