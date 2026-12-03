@@ -12,15 +12,15 @@
     "http-caching",
     "http-headers"
   ],
-  "homepage": "https://github.com/touhidur/http-cache-control",
-  "bugs": "https://github.com/touhidur/http-cache-control/issues",
+  "homepage": "https://github.com/touhidurrr/http-cache-control",
+  "bugs": "https://github.com/touhidurrr/http-cache-control/issues",
   "license": "BSD-3-Clause",
   "author": {
     "name": "Md. Touhidur Rahman",
     "email": "http-cache-control@touhidur.bd",
     "url": "https://touhidur.bd"
   },
-  "repository": "https://github.com/touhidur/http-cache-control",
+  "repository": "https://github.com/touhidurrr/http-cache-control",
   "funding": [
     {
       "type": "buymeacoffee",
